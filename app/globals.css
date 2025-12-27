@@ -1,0 +1,45 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 0 0% 8%;
+    --foreground: 0 0% 98%;
+    --accent: 60 100% 50%;
+    --accent-foreground: 0 0% 8%;
+    --border: 0 0% 20%;
+    --muted: 0 0% 15%;
+    --muted-foreground: 0 0% 65%;
+  }
+
+  .light {
+    --background: 0 0% 98%;
+    --foreground: 0 0% 8%;
+    --accent: 60 100% 50%;
+    --accent-foreground: 0 0% 8%;
+    --border: 0 0% 85%;
+    --muted: 0 0% 95%;
+    --muted-foreground: 0 0% 45%;
+  }
+
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+    font-feature-settings: "rlig" 1, "calt" 1;
+  }
+
+  html {
+    scroll-behavior: smooth;
+  }
+}
+
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+}
+
